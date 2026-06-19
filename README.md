@@ -35,6 +35,10 @@ Le script lit `cdm_final.csv`, calcule les scores normalisés, lance la simulati
 
 `cdm_final.csv` contient, pour chaque équipe qualifiée à la Coupe du Monde 2026 : son nom, son classement FIFA, un indicateur de forme récente, et une estimation de la qualité de son effectif.
 
+## Résultat
+
+![Probabilités de victoire par équipe](Graphique.png)
+
 ## Auteur
 
 Jack Mankarious
